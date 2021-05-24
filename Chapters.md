@@ -38,7 +38,14 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td></td><td></td><td><a href="">link</a></td><tr>
+<tr><td>1.</td><td>CICD</td><td><a href="">link</a></td><tr>
+<tr><td>2.</td><td>Workflow Definition</td><td><a href="">link</a></td><tr>
+<tr><td>3.</td><td>Source Code & Building Part-1</td><td><a href="">link</a></td><tr>
+<tr><td>4.</td><td>Source Code & Building Part-2</td><td><a href="">link</a></td><tr>
+<tr><td>5.</td><td>Automatic build & deployment</td><td><a href="">link</a></td><tr>
+<tr><td>6.</td><td>Creation of the Production Environment Part -1 </td><td><a href="">link</a></td><tr>
+<tr><td>7.</td><td>Creation of the Production Environment Part -1 </td><td><a href="">link</a></td><tr>
+<tr><td>8.</td><td>Extending CICD for the production environment </td><td><a href="">link</a></td><tr>
 
 </table>
 
