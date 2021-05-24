@@ -3,24 +3,24 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>1.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>2.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>3.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>4.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>5.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>1.</td><td>Welcome to the Course!</td><td><a href="">link</a></td><tr>
+<tr><td>2.</td><td>What you 'll learn</td><td><a href="">link</a></td><tr>
+<tr><td>3.</td><td>The Bookstore project</td><td><a href="">link</a></td><tr>
+<tr><td>4.</td><td>The Bookstore project : prerequisites </td><td><a href="">link</a></td><tr>
+<tr><td>5.</td><td>Demo: Creation of the Physical requesites </td><td><a href="">link</a></td><tr>
 </table>
 
 # Chapter- 2 - Networking and EKS
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>6.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>7.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>8.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>9.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>10.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>11.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>12.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>6.</td><td>Networking & EKS </td><td><a href="">link</a></td><tr>
+<tr><td>7.</td><td>Go Private,Go Secure , Go OpenVPN</td><td><a href="">link</a></td><tr>
+<tr><td>8.</td><td>DSN - Do Not Suffer</td><td><a href="">link</a></td><tr>
+<tr><td>9.</td><td>Demo : ACM</td><td><a href="">link</a></td><tr>
+<tr><td>10.</td><td>External DNS</td><td><a href="">link</a></td><tr>
+<tr><td>11.</td><td>Installing the Bookstore- Part1</td><td><a href="">link</a></td><tr>
+<tr><td>12.</td><td>Installing the Bookstore- Part2</td><td><a href="">link</a></td><tr>
 <tr><td>13.</td><td></td><td><a href="">link</a></td><tr>
 <tr><td>14.</td><td></td><td><a href="">link</a></td><tr>
 </table>
