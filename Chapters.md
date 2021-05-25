@@ -14,15 +14,25 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>6.</td><td>Networking & EKS </td><td><a href="">link</a></td><tr>
-<tr><td>7.</td><td>Go Private,Go Secure , Go OpenVPN</td><td><a href="">link</a></td><tr>
-<tr><td>8.</td><td>DSN - Do Not Suffer</td><td><a href="">link</a></td><tr>
-<tr><td>9.</td><td>Demo : ACM</td><td><a href="">link</a></td><tr>
-<tr><td>10.</td><td>External DNS</td><td><a href="">link</a></td><tr>
-<tr><td>11.</td><td>Installing the Bookstore- Part1</td><td><a href="">link</a></td><tr>
-<tr><td>12.</td><td>Installing the Bookstore- Part2</td><td><a href="">link</a></td><tr>
-<tr><td>13.</td><td>CNI and EKS - Integration with VPC</td><td><a href="">link</a></td><tr>
-<tr><td>14.</td><td>Demo: CNI</td><td><a href="">link</a></td><tr>
+
+<tr><td>6.</td><td>Networking & EKS </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/networking_and_eks.md">link</a></td><tr>
+
+<tr><td>7.</td><td>Go Private,Go Secure , Go OpenVPN</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/go_private%2Cgo_secure%2Cgo_open_vpn.md">link</a></td><tr>
+
+<tr><td>8.</td><td>DSN - Do Not Suffer</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/dns_do_not_suffer.md">link</a></td><tr>
+
+<tr><td>9.</td><td>Demo : ACM</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/demo_acm.md">link</a></td><tr>
+
+<tr><td>10.</td><td>External DNS</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/external_dns.md">link</a></td><tr>
+
+<tr><td>11.</td><td>Installing the Bookstore- Part1</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/installing_the_bookstore_p1.md">link</a></td><tr>
+
+<tr><td>12.</td><td>Installing the Bookstore- Part2</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/installing_the_bookstore_p2.md">link</a></td><tr>
+
+<tr><td>13.</td><td>CNI and EKS - Integration with VPC</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/CNI_and_eks_integration_with_VPC.md">link</a></td><tr>
+
+<tr><td>14.</td><td>Demo: CNI</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch2/demo_cni.md">link</a></td><tr>
+
 </table>
 
 # Chapter- 3 - Achieve Least privilege principle 
