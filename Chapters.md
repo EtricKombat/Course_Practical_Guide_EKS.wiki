@@ -65,8 +65,10 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>26.</td><td>CICD</td><td><a href="">link</a></td><tr>
-<tr><td>27.</td><td>Workflow Definition</td><td><a href="">link</a></td><tr>
+<tr><td>26.</td><td>CICD</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/cicd.md">link</a></td><tr>
+
+<tr><td>27.</td><td>Workflow Definition</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/workflow_definition.md">link</a></td><tr>
+
 <tr><td>28.</td><td>Source Code & Building Part-1</td><td><a href="">link</a></td><tr>
 <tr><td>29.</td><td>Source Code & Building Part-2</td><td><a href="">link</a></td><tr>
 <tr><td>30.</td><td>Automatic build & deployment</td><td><a href="">link</a></td><tr>
