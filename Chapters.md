@@ -3,11 +3,16 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>1.</td><td>Welcome to the Course!</td><td><a href="">link</a></td><tr>
-<tr><td>2.</td><td>What you 'll learn</td><td><a href="">link</a></td><tr>
-<tr><td>3.</td><td>The Bookstore project</td><td><a href="">link</a></td><tr>
-<tr><td>4.</td><td>The Bookstore project : prerequisites </td><td><a href="">link</a></td><tr>
-<tr><td>5.</td><td>Demo: Creation of the Physical requesites </td><td><a href="">link</a></td><tr>
+<tr><td>1.</td><td>Welcome to the Course!</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch1/welcome_to_the_course.md">link</a></td><tr>
+
+<tr><td>2.</td><td>What you 'll learn</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch1/what_you_will_learn.md">link</a></td><tr>
+
+
+<tr><td>3.</td><td>The Bookstore project</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch1/The_BookStore_project.md">link</a></td><tr>
+
+<tr><td>4.</td><td>The Bookstore project : prerequisites </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch1/The_BookStore_project_pre-requsites.md">link</a></td><tr>
+
+<tr><td>5.</td><td>Demo: Creation of the Physical requesites </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch1/Demo_Creation_of_the_physical_requisites.md">link</a></td><tr>
 </table>
 
 # Chapter- 2 - Networking and EKS
