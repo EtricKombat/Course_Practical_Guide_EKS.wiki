@@ -21,8 +21,8 @@
 <tr><td>10.</td><td>External DNS</td><td><a href="">link</a></td><tr>
 <tr><td>11.</td><td>Installing the Bookstore- Part1</td><td><a href="">link</a></td><tr>
 <tr><td>12.</td><td>Installing the Bookstore- Part2</td><td><a href="">link</a></td><tr>
-<tr><td>13.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>14.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>13.</td><td>CNI and EKS - Integration with VPC</td><td><a href="">link</a></td><tr>
+<tr><td>14.</td><td>Demo: CNI</td><td><a href="">link</a></td><tr>
 </table>
 
 # Chapter- 3 - Achieve Least privilege principle 
@@ -30,11 +30,11 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>15.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>16.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>17.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>18.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>19.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>15.</td><td>Achieve Least privilege principle</td><td><a href="">link</a></td><tr>
+<tr><td>16.</td><td>IAM roles for service accounts</td><td><a href="">link</a></td><tr>
+<tr><td>17.</td><td>Demo : IAM Roles for service account</td><td><a href="">link</a></td><tr>
+<tr><td>18.</td><td>Demo : update all application</td><td><a href="">link</a></td><tr>
+<tr><td>19.</td><td>Demo : update all the application continu</td><td><a href="">link</a></td><tr>
 
 </table>
 
@@ -43,12 +43,12 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>20.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>21.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>22.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>23.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>24.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>25.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>20.</td><td>Spot instances</td><td><a href="">link</a></td><tr>
+<tr><td>21.</td><td>spot instances - termination handler</td><td><a href="">link</a></td><tr>
+<tr><td>22.</td><td>eks managed node groups</td><td><a href="">link</a></td><tr>
+<tr><td>23.</td><td>eks + fargate</td><td><a href="">link</a></td><tr>
+<tr><td>24.</td><td>Demo: EKS + Fargate </td><td><a href="">link</a></td><tr>
+<tr><td>25.</td><td>Comparison</td><td><a href="">link</a></td><tr>
 </table>
 
 # Chapter- 5 - CI/CD
@@ -71,13 +71,13 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>34.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>35.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>36.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>37.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>38.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>39.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>40.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>34.</td><td>Service Mesh with AppMesh</td><td><a href="">link</a></td><tr>
+<tr><td>35.</td><td>Installing the App mesh controller</td><td><a href="">link</a></td><tr>
+<tr><td>36.</td><td>Creating the mesh through kubernetes</td><td><a href="">link</a></td><tr>
+<tr><td>37.</td><td>Creating AppMesh Components for each app</td><td><a href="">link</a></td><tr>
+<tr><td>38.</td><td>Enabling Visibility from x-ray</td><td><a href="">link</a></td><tr>
+<tr><td>39.</td><td>retry policies</td><td><a href="">link</a></td><tr>
+<tr><td>40.</td><td>conclusions</td><td><a href="">link</a></td><tr>
 
 </table>
 
@@ -85,8 +85,8 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>41.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>42.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>43.</td><td></td><td><a href="">link</a></td><tr>
-<tr><td>44.</td><td></td><td><a href="">link</a></td><tr>
+<tr><td>41.</td><td>Review</td><td><a href="">link</a></td><tr>
+<tr><td>42.</td><td>Clean up</td><td><a href="">link</a></td><tr>
+<tr><td>43.</td><td>Next Steps</td><td><a href="">link</a></td><tr>
+<tr><td>44.</td><td>Thanks for watching</td><td><a href="">link</a></td><tr>
 </table>
