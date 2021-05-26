@@ -106,8 +106,8 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>41.</td><td>Review</td><td><a href="">link</a></td><tr>
-<tr><td>42.</td><td>Clean up</td><td><a href="">link</a></td><tr>
-<tr><td>43.</td><td>Next Steps</td><td><a href="">link</a></td><tr>
-<tr><td>44.</td><td>Thanks for watching</td><td><a href="">link</a></td><tr>
+<tr><td>41.</td><td>Review</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch7/review.md">link</a></td><tr>
+<tr><td>42.</td><td>Clean up</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch7/clean_up.md">link</a></td><tr>
+<tr><td>43.</td><td>Next Steps</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch7/next_steps.md">link</a></td><tr>
+<tr><td>44.</td><td>Thanks for watching</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch7/thanks_for_watching.md">link</a></td><tr>
 </table>
