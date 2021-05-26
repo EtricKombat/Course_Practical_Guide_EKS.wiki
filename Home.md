@@ -78,9 +78,10 @@
 
 <tr><td>27.</td><td>Workflow Definition</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/workflow_definition.md">link</a></td><tr>
 
-<tr><td>28.</td><td>Source Code & Building Part-1</td><td><a href="">link</a></td><tr>
-<tr><td>29.</td><td>Source Code & Building Part-2</td><td><a href="">link</a></td><tr>
-<tr><td>30.</td><td>Automatic build & deployment</td><td><a href="">link</a></td><tr>
+<tr><td>28.</td><td>Source Code & Building Part-1</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/source_code_%26_build_part_1.md">link</a></td><tr>
+
+<tr><td>29.</td><td>Source Code & Building Part-2</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/source_code_%26_build_part_2.md">link</a></td><tr>
+<tr><td>30.</td><td>Automatic build & deployment</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/automatic_build_%26_deployment.md">link</a></td><tr>
 <tr><td>31.</td><td>Creation of the Production Environment Part -1 </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/creation_of_production_environment_p1.md">link</a></td><tr>
 <tr><td>32.</td><td>Creation of the Production Environment Part -2 </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/creation_of_production_environment_p2.md">link</a></td><tr>
 <tr><td>33.</td><td>Extending CICD for the production environment </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch5/extending_CICD_for_the_production_environment.md">link</a></td><tr>
