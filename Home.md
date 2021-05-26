@@ -45,11 +45,15 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>15.</td><td>Achieve Least privilege principle</td><td><a href="">link</a></td><tr>
-<tr><td>16.</td><td>IAM roles for service accounts</td><td><a href="">link</a></td><tr>
-<tr><td>17.</td><td>Demo : IAM Roles for service account</td><td><a href="">link</a></td><tr>
-<tr><td>18.</td><td>Demo : update all application</td><td><a href="">link</a></td><tr>
-<tr><td>19.</td><td>Demo : update all the application continu</td><td><a href="">link</a></td><tr>
+<tr><td>15.</td><td>Achieve Least privilege principle</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch3/achieve_least_privileged_principle_containers_with_there_own_permission.md">link</a></td><tr>
+
+<tr><td>16.</td><td>IAM roles for service accounts</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch3/iam_roles_for_service_account.md">link</a></td><tr>
+
+<tr><td>17.</td><td>Demo : IAM Roles for service account</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch3/demo_IAM_Roles_for_services_account.md">link</a></td><tr>
+
+<tr><td>18.</td><td>Demo : update all application</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch3/demo_update_all_the_application.md">link</a></td><tr>
+
+<tr><td>19.</td><td>Demo : update all the application continu</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch3/update_all_the_application_continu.md">link</a></td><tr>
 
 </table>
 
@@ -58,12 +62,12 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>20.</td><td>Spot instances</td><td><a href="">link</a></td><tr>
-<tr><td>21.</td><td>spot instances - termination handler</td><td><a href="">link</a></td><tr>
-<tr><td>22.</td><td>eks managed node groups</td><td><a href="">link</a></td><tr>
-<tr><td>23.</td><td>eks + fargate</td><td><a href="">link</a></td><tr>
-<tr><td>24.</td><td>Demo: EKS + Fargate </td><td><a href="">link</a></td><tr>
-<tr><td>25.</td><td>Comparison</td><td><a href="">link</a></td><tr>
+<tr><td>20.</td><td>Spot instances</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch4/spot_instances.md">link</a></td><tr>
+<tr><td>21.</td><td>spot instances - termination handler</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch4/spot_instances_termination_handler.md">link</a></td><tr>
+<tr><td>22.</td><td>eks managed node groups</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch4/eks_managed_note_groups.md">link</a></td><tr>
+<tr><td>23.</td><td>eks + fargate</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch4/eks%2Bfargate.md">link</a></td><tr>
+<tr><td>24.</td><td>Demo: EKS + Fargate </td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch4/demo_eks%2Bfargate.md">link</a></td><tr>
+<tr><td>25.</td><td>Comparison</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch4/comparision.md">link</a></td><tr>
 </table>
 
 # Chapter- 5 - CI/CD
@@ -88,13 +92,13 @@
 
 <table>
 <tr><th>SlNo</th><th>Topic</th><th>Link</th></tr>
-<tr><td>34.</td><td>Service Mesh with AppMesh</td><td><a href="">link</a></td><tr>
-<tr><td>35.</td><td>Installing the App mesh controller</td><td><a href="">link</a></td><tr>
-<tr><td>36.</td><td>Creating the mesh through kubernetes</td><td><a href="">link</a></td><tr>
-<tr><td>37.</td><td>Creating AppMesh Components for each app</td><td><a href="">link</a></td><tr>
-<tr><td>38.</td><td>Enabling Visibility from x-ray</td><td><a href="">link</a></td><tr>
-<tr><td>39.</td><td>retry policies</td><td><a href="">link</a></td><tr>
-<tr><td>40.</td><td>conclusions</td><td><a href="">link</a></td><tr>
+<tr><td>34.</td><td>Service Mesh with AppMesh</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/service_mesh_with_appmesh.md">link</a></td><tr>
+<tr><td>35.</td><td>Installing the App mesh controller</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/installing_the_appmesh_controller.md">link</a></td><tr>
+<tr><td>36.</td><td>Creating the mesh through kubernetes</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/creating_the_mesh_through_kubernetes.md">link</a></td><tr>
+<tr><td>37.</td><td>Creating AppMesh Components for each app</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/creating_appmesh_components_for_each_app.md">link</a></td><tr>
+<tr><td>38.</td><td>Enabling Visibility from x-ray</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/enabling_visibility_from_xray.md">link</a></td><tr>
+<tr><td>39.</td><td>retry policies</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/retry_policies.md">link</a></td><tr>
+<tr><td>40.</td><td>conclusions</td><td><a href="https://github.com/EtricKombat/Course_Practical_Guide_EKS/blob/master/_docs/ch6/conclusion.md">link</a></td><tr>
 
 </table>
 
